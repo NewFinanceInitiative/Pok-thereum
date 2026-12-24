@@ -5,8 +5,6 @@
 // 01001001 01101110 01101001 01110100 01101001
 // 01100001 01110100 01101001 01110110 01100101 
 
-// This baby is going to keep your life so private, so protected and so professional.
-
 pragma solidity ^0.8.0;
 
 contract PokèthereumLive {
